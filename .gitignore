@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local inputs (internal templates and dumps)
+Данные/
+Шаблоны/
+_preview*/
+_preview_v1/
+
+# Generated decks
+*.pptx
+*.pdf
